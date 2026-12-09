@@ -50,6 +50,7 @@ pip install keyboard
 
 ```
 python multitool.py
+
 Сборка в исполняемый файл (.exe)
 Для компиляции скрипта в один независимый .exe файл используется PyInstaller:
 
