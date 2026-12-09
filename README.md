@@ -55,14 +55,17 @@ python multitool.py
 Для компиляции скрипта в один независимый .exe файл используется PyInstaller:
 
 Установите PyInstaller: 
-```
+```bash
 pip install pyinstaller
+
 
 Убедитесь, что в папке проекта находится файл иконки icon.ico.
 
 Выполните команду в терминале:
-```
+
+```bash
 pyinstaller --onefile --noconsole --icon=icon.ico --name=Multitool multitool.py
+
 
 Готовый файл будет находиться в папке dist.
 
