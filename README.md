@@ -59,7 +59,6 @@ pip install pyinstaller
 Убедитесь, что в папке проекта находится файл иконки icon.ico.
 
 Выполните команду в терминале:
-
 ```
 pyinstaller --onefile --noconsole --icon=icon.ico --name=Multitool multitool.py
 
