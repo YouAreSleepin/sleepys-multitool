@@ -31,33 +31,6 @@
 2. Скачайте последнюю версию Multitool.exe.
 3. Запустите файл. Установка Python не требуется.
 
-### Для разработчиков (запуск из исходников)
-1. Установите Python (при установке отметьте пункт Add Python to PATH).
-2. Клонируйте репозиторий, создайте виртуальное окружение и установите зависимости.
-3. Запустите скрипт.
-
-Команды для терминала:
-git clone https://github.com/ваш_ник/sleepys-multitool.git
-cd sleepys-multitool
-python -m venv .venv
-.\.venv\Scripts\activate
-pip install keyboard
-python multitool.py
-
-## Сборка в исполняемый файл (.exe)
-
-Для компиляции скрипта в один независимый файл используется PyInstaller.
-
-1. Установите PyInstaller.
-2. Убедитесь, что в папке проекта находится файл иконки icon.ico.
-3. Выполните команды в терминале.
-
-Команды для сборки:
-pip install pyinstaller
-pyinstaller --onefile --noconsole --icon=icon.ico --name=Multitool multitool.py
-
-Готовый файл будет находиться в папке dist.
-
 ## Используемые технологии
 
 *   Python 3.8+
